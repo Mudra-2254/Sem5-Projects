@@ -1,0 +1,103 @@
+:root {
+    --theme-color: #8b2e3b;
+    --theme-dark: rgba(139,46,59,0.4);
+    --theme-light: rgba(139,46,59,0.1);
+    --text-color: #333;
+    --bg-color: #e8f1fb; /* Baby blue background */
+    --card-bg-color: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background: var(--bg-color);
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: var(--theme-color) !important;
+}
+
+.navbar a {
+    color: #ffffff !important;
+}
+
+.text-theme {
+    color: var(--theme-color) !important;
+}
+
+.btn-theme {
+    background: var(--theme-color);
+    color: #fff !important;
+    border: none;
+    border-radius: 25px;
+    padding: 0.6rem 1.4rem;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.btn-theme:hover {
+    background: var(--theme-dark);
+}
+
+.card {
+    background: var(--card-bg-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(139,46,59,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(139,46,59,0.25);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(139,46,59,0.25);
+}
+
+.alert-info {
+    background: var(--theme-light);
+    color: var(--theme-color);
+    font-weight: bold;
+    border-radius: 12px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: var(--theme-color);
+    color: #fff;
+    padding: 3rem 1rem;
+    margin-top: 3rem;
+}
+
+footer h5 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+footer a {
+    color: #fff;
+}
+
+footer .copy {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
